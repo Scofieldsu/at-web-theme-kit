@@ -29,7 +29,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.webp">
-  <img src="docs/images/hero-light.webp" alt="起步工程：总览、流程设置、任务列表、样式参考" width="100%">
+  <img src="docs/images/hero-light.webp" alt="起步工程在晴空、曜石、水墨、绯红四套主题下的总览、流程设置、任务列表等页面" width="100%">
 </picture>
 
 这套风格从 [at-web](https://github.com/Scofieldsu/at-web) 中抽出来，面向运维、测试、配置管理这类内部控制台：信息密度高，每天长时间使用。仓库里有三样东西：讲清楚“为什么这样设计”的文档，写页面必须遵守的规则，以及一个装完依赖就能跑、和 at-web 外观一致的起步工程。新项目从这里开始，第一天就有完整的主题、导航、登录页和常用页面模式。
